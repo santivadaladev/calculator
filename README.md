@@ -15,3 +15,5 @@ Calcolatrice web minimal sviluppata in HTML, CSS e JavaScript.
 
 ## 📦 Deploy
 Compatibile con GitHub Pages, Vercel, Netlify.
+
+https://santivadaladev.github.io/calculator/
